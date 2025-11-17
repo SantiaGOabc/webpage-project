@@ -1,0 +1,87 @@
+.home {
+  font-family: 'Arial', sans-serif;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: center;
+  background: linear-gradient(to bottom, #f0f8ff, #e6f7ff);
+  min-height: 100vh;
+  color: #333;
+  line-height: 1.6;
+}
+
+.home h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #007bff;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.home p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.auth-status {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid #ddd;
+}
+
+.auth-status h2 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.auth-status p {
+  font-size: 1rem;
+  color: #666;
+}
+
+/* Estilos específicos para autenticado */
+.auth-status.authenticated h2 {
+  color: #28a745;
+}
+
+.auth-status.authenticated p {
+  color: #155724;
+}
+
+/* Estilos específicos para no autenticado */
+.auth-status.not-authenticated h2 {
+  color: #dc3545;
+}
+
+.auth-status.not-authenticated p {
+  color: #721c24;
+}
+
+.home p:last-of-type {
+  font-size: 0.9rem;
+  color: #888;
+  margin-top: 40px;
+  font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .home h1 {
+    font-size: 2rem;
+  }
+  
+  .home p {
+    font-size: 1rem;
+  }
+  
+  .auth-status {
+    padding: 15px;
+  }
+  
+  .auth-status h2 {
+    font-size: 1.5rem;
+  }
+}
